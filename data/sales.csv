@@ -1,0 +1,11 @@
+data;cliente;categoria;cidade;canal;status;valor
+2026-01-05;Ana;Eletronicos;Caraguatatuba;site;concluido;899,90
+2026-01-12;Bruno;Eletronicos;Sao Jose dos Campos;site;concluido;1299,00
+2026-01-20;Ana;Casa;Pindamonhangaba;loja;concluido;249,90
+2026-02-03;Carla;Beleza;Taubate;site;cancelado;119,90
+2026-02-14;Diego;Eletronicos;Caraguatatuba;app;concluido;549,00
+2026-02-21;Elisa;Casa;Ubatuba;site;concluido;389,90
+2026-03-02;Fabio;Esporte;Caraguatatuba;loja;concluido;299,90
+2026-03-15;Ana;Beleza;Caraguatatuba;app;concluido;89,90
+2026-03-22;Gabi;Eletronicos;Taubate;site;concluido;1999,00
+2026-03-28;Heitor;Esporte;Pindamonhangaba;site;cancelado;179,90
