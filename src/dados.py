@@ -18,7 +18,17 @@ ALIASES = {
     "cidade": ["cidade", "city", "customer_city"],
     "canal": ["canal", "channel", "sales_channel"],
     "status": ["status", "order_status", "situacao"],
-    "valor": ["valor", "amount", "total", "order_total", "preco", "price"],
+    "valor": [
+        "valor",
+        "amount",
+        "total",
+        "order_total",
+        "preco",
+        "price",
+        "preco_unitario",
+        "valor_unitario",
+        "unit_price",
+    ],
     "quantidade": ["quantidade", "quantity", "qty"],
     "receita": ["receita", "revenue", "sales", "valor_total"],
 }
