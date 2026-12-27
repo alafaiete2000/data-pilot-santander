@@ -69,18 +69,17 @@ selecionado no painel. A mesma informação também virou a ferramenta
 
 ## Prints do projeto
 
-![Painel do Data Pilot](assets/painel.png)
+![Painel do Data Pilot](Print%20do%20painel.png)
 
-![Chat Conversar com os dados](assets/chat.png)
+![Chat Conversar com os dados](chat.png)
 
 ## Estrutura do projeto
 
 ```text
 .
 ├── app.py              # Interface Streamlit (Painel e chat)
-├── assets/
-│   ├── painel.png      # Print do painel
-│   └── chat.png        # Print do chat
+├── Print do painel.png # Print do painel
+├── chat.png            # Print do chat
 ├── data/
 │   └── sales.csv       # Base de pedidos de e-commerce
 ├── src/
